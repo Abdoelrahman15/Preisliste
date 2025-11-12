@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preisliste</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .menu-container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 40px 30px;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 1.8em;
+            color: #667eea;
+            margin-bottom: 20px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .icon {
+            font-size: 1.2em;
+        }
+
+        .item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 20px;
+            margin-bottom: 12px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 15px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .item-name {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .item-price {
+            font-size: 1.5em;
+            font-weight: 800;
+            color: #764ba2;
+            background: white;
+            padding: 5px 15px;
+            border-radius: 10px;
+        }
+
+        .coming-soon {
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+            border-radius: 20px;
+            margin-top: 20px;
+        }
+
+        .coming-soon-text {
+            font-size: 1.4em;
+            font-weight: 700;
+            color: #333;
+        }
+
+        @media (max-width: 480px) {
+            .menu-container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .section-title {
+                font-size: 1.5em;
+            }
+
+            .item-name {
+                font-size: 1.1em;
+            }
+
+            .item-price {
+                font-size: 1.3em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+        <div class="header">
+            <h1>🎯 PREISLISTE</h1>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">
+                <span class="icon">🥤</span>
+                Getränke
+            </h2>
+            
+            <div class="item">
+                <span class="item-name">Red Bull</span>
+                <span class="item-price">2,00€</span>
+            </div>
+
+            <div class="item">
+                <span class="item-name">Cola</span>
+                <span class="item-price">1,00€</span>
+            </div>
+
+            <div class="item">
+                <span class="item-name">CapriSun</span>
+                <span class="item-price">0,60€</span>
+            </div>
+        </div>
+
+        <div class="coming-soon">
+            <p class="coming-soon-text">🍿 Snacks demnächst verfügbar!</p>
+        </div>
+    </div>
+</body>
+</html>
